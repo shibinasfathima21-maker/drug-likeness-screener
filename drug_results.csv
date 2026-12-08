@@ -1,0 +1,26 @@
+Drug,MW,LogP,HBD,HBA,Lipinski
+Paracetamol,151.2,1.35,2,2,PASS
+Ibuprofen,206.3,3.07,1,1,PASS
+Aspirin,180.2,1.31,1,3,PASS
+Caffeine,194.2,-1.03,0,3,PASS
+Metformin,129.2,-1.24,3,1,PASS
+Amoxicillin,365.4,0.02,4,6,PASS
+Cetirizine,374.9,3.23,1,4,PASS
+Omeprazole,345.4,2.9,1,5,PASS
+Atorvastatin,558.7,6.31,4,4,FAIL
+Vitamin C,176.1,-1.41,4,6,PASS
+Penicillin,334.4,0.86,2,4,PASS
+Morphine,315.4,0.56,3,5,PASS
+Diazepam,284.7,3.15,0,2,PASS
+Salbutamol,239.3,1.31,4,4,PASS
+Loratadine,380.9,5.27,0,3,FAIL
+Ranitidine,300.4,1.58,0,5,PASS
+Ciprofloxacin,331.3,1.58,2,4,PASS
+Glucose,180.2,-3.22,5,6,PASS
+Curcumin,368.4,3.37,2,6,PASS
+Nicotine,162.2,1.85,0,2,PASS
+Codeine,312.4,1.71,1,4,PASS
+Tramadol,263.4,2.63,1,3,PASS
+Diclofenac,296.2,4.36,2,2,PASS
+Naproxen,230.3,3.04,1,2,PASS
+Warfarin,280.3,4.25,1,3,PASS
