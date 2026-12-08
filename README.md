@@ -42,6 +42,14 @@ Analyzed relationship between MW, TPSA and LogP.
 - TPSA increases -> LogP decreases (Polar drugs are water-soluble)
 - Atorvastatin is an outlier - high MW, high TPSA, still high LogP
 
+## 📊 Graphs
+
+### Lipinski Screening
+![Lipinski](lipinski_graph.png)
+
+### QSAR Analysis
+![QSAR](qsar_graph.png)
+
 ## 📁 Files
 
 - `drug_results.csv` - Full results for 25 drugs
