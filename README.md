@@ -36,6 +36,12 @@ For each drug (SMILES), I calculated:
 - Matplotlib
 - Google Colab
 
+## 📈 Part 2: QSAR Analysis
+
+Analyzed relationship between MW, TPSA and LogP.
+- TPSA increases -> LogP decreases (Polar drugs are water-soluble)
+- Atorvastatin is an outlier - high MW, high TPSA, still high LogP
+
 ## 📁 Files
 
 - `drug_results.csv` - Full results for 25 drugs
